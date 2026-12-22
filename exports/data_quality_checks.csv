@@ -1,0 +1,8 @@
+check,status,passed,detail,built_at
+staging row count,pass,True,"64,000 rows (expect about 64,000)",2026-12-22T15:53:12.942139+00:00
+customer_id unique,pass,True,0 duplicates,2026-12-22T15:53:12.942139+00:00
+no nulls in key columns,pass,True,0 null rows,2026-12-22T15:53:12.942139+00:00
+spend only for buyers,pass,True,0 rows with spend but no conversion,2026-12-22T15:53:12.942139+00:00
+cube grand total matches staging,pass,True,"cube 64,000 vs staging 64,000",2026-12-22T15:53:12.942139+00:00
+readout freshness,pass,True,built 81.2 h ago (limit 168 h),2026-12-22T15:53:12.942139+00:00
+arm split near 1/3 each,pass,True,max deviation under 1 point,2026-12-22T15:53:12.942139+00:00

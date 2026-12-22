@@ -1,0 +1,11 @@
+data/
+*.duckdb
+# ...but ship the slim, marts-only API database (public aggregates, ~6 MB).
+# Rebuild with `python scripts/build_api_db.py` after a data change.
+!deploy/liftlab.duckdb
+__pycache__/
+.venv/
+.pytest_cache/
+reports/logs/
+node_modules/
+web/.next/

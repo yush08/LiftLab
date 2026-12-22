@@ -1,0 +1,481 @@
+arm,history_segment,zip_type,purchase_channel,grouping_id,customers,visits,conversions,spend
+ALL,ALL,ALL,ALL,15,64000,9394,578,67258.13
+womens_email,ALL,ALL,ALL,7,21387,3238,189,23038.11
+control,ALL,ALL,ALL,7,21306,2262,122,13908.330000000002
+mens_email,ALL,ALL,ALL,7,21307,3894,267,30311.69
+mens_email,4) $350 - $500,ALL,ALL,3,2097,502,42,5408.6
+mens_email,3) $200 - $350,ALL,ALL,3,4090,862,63,6010.1
+mens_email,2) $100 - $200,ALL,ALL,3,4691,751,42,5287.43
+womens_email,1) $0 - $100,ALL,ALL,3,7634,1005,61,8723.470000000001
+womens_email,5) $500 - $750,ALL,ALL,3,1662,292,26,3032.33
+mens_email,"7) $1,000 +",ALL,ALL,3,464,122,11,1620.23
+womens_email,"7) $1,000 +",ALL,ALL,3,428,94,11,2001.58
+control,"6) $750 - $1,000",ALL,ALL,3,622,96,3,217.40999999999997
+womens_email,3) $200 - $350,ALL,ALL,3,4155,675,26,2533.4700000000003
+womens_email,4) $350 - $500,ALL,ALL,3,2188,417,20,1989.72
+mens_email,"6) $750 - $1,000",ALL,ALL,3,644,139,16,1213.0900000000001
+mens_email,5) $500 - $750,ALL,ALL,3,1597,333,22,2622.0600000000004
+mens_email,1) $0 - $100,ALL,ALL,3,7724,1185,71,8150.18
+control,2) $100 - $200,ALL,ALL,3,4836,440,20,2045.12
+control,5) $500 - $750,ALL,ALL,3,1652,181,9,890.19
+control,1) $0 - $100,ALL,ALL,3,7612,646,32,3934.59
+control,"7) $1,000 +",ALL,ALL,3,416,69,6,902.6400000000001
+control,4) $350 - $500,ALL,ALL,3,2124,319,24,2145.8100000000004
+control,3) $200 - $350,ALL,ALL,3,4044,511,28,3772.57
+womens_email,"6) $750 - $1,000",ALL,ALL,3,593,124,8,591.6899999999999
+womens_email,2) $100 - $200,ALL,ALL,3,4727,631,37,4165.849999999999
+mens_email,4) $350 - $500,Rural,ALL,1,308,87,4,516.23
+control,1) $0 - $100,Suburban,ALL,1,3520,287,12,1478.17
+womens_email,2) $100 - $200,Urban,ALL,1,1833,230,11,1230.85
+mens_email,"6) $750 - $1,000",Urban,ALL,1,254,60,10,1008.0799999999999
+control,1) $0 - $100,Rural,ALL,1,1080,132,4,253.38
+mens_email,4) $350 - $500,Suburban,ALL,1,960,220,21,2567.2799999999997
+womens_email,2) $100 - $200,Rural,ALL,1,731,115,9,1012.3699999999999
+mens_email,4) $350 - $500,Urban,ALL,1,829,195,17,2325.09
+mens_email,"6) $750 - $1,000",Suburban,ALL,1,285,53,4,145.03
+control,5) $500 - $750,Rural,ALL,1,266,43,2,234.29000000000002
+control,4) $350 - $500,Rural,ALL,1,316,68,4,168.14000000000001
+control,"7) $1,000 +",Rural,ALL,1,68,10,2,199.47
+womens_email,4) $350 - $500,Urban,ALL,1,866,171,7,1016.72
+mens_email,"7) $1,000 +",Suburban,ALL,1,217,62,7,1402.12
+mens_email,"7) $1,000 +",Urban,ALL,1,187,46,3,188.12
+control,2) $100 - $200,Rural,ALL,1,706,90,6,681.41
+womens_email,"6) $750 - $1,000",Rural,ALL,1,68,17,1,55.02
+womens_email,4) $350 - $500,Suburban,ALL,1,997,180,8,581.1600000000001
+womens_email,"7) $1,000 +",Urban,ALL,1,169,37,3,327.93
+womens_email,5) $500 - $750,Rural,ALL,1,263,58,3,448.91
+womens_email,"7) $1,000 +",Rural,ALL,1,60,10,2,232.59
+womens_email,5) $500 - $750,Urban,ALL,1,672,107,15,1783.73
+womens_email,"7) $1,000 +",Suburban,ALL,1,199,47,6,1441.06
+womens_email,5) $500 - $750,Suburban,ALL,1,727,127,8,799.69
+mens_email,2) $100 - $200,Urban,ALL,1,1916,289,15,1356.69
+control,"6) $750 - $1,000",Rural,ALL,1,101,19,0,0.0
+mens_email,5) $500 - $750,Urban,ALL,1,704,141,7,474.88
+control,3) $200 - $350,Rural,ALL,1,602,120,8,871.35
+mens_email,3) $200 - $350,Suburban,ALL,1,1838,362,27,2449.89
+mens_email,1) $0 - $100,Urban,ALL,1,3056,445,28,3269.08
+womens_email,3) $200 - $350,Rural,ALL,1,619,132,5,492.35999999999996
+mens_email,3) $200 - $350,Rural,ALL,1,635,165,11,806.1
+womens_email,1) $0 - $100,Urban,ALL,1,3060,380,30,4793.460000000001
+control,"6) $750 - $1,000",Suburban,ALL,1,283,40,0,0.0
+womens_email,3) $200 - $350,Suburban,ALL,1,1846,292,11,674.0699999999999
+control,3) $200 - $350,Suburban,ALL,1,1743,207,14,2258.33
+mens_email,5) $500 - $750,Rural,ALL,1,238,55,3,307.99
+control,"6) $750 - $1,000",Urban,ALL,1,238,37,3,217.40999999999997
+mens_email,2) $100 - $200,Rural,ALL,1,704,156,8,1684.19
+control,3) $200 - $350,Urban,ALL,1,1699,184,6,642.89
+womens_email,3) $200 - $350,Urban,ALL,1,1690,251,10,1367.0400000000002
+mens_email,1) $0 - $100,Rural,ALL,1,1193,233,15,1533.4299999999998
+womens_email,1) $0 - $100,Suburban,ALL,1,3459,442,19,2485.13
+womens_email,"6) $750 - $1,000",Urban,ALL,1,266,54,3,270.59000000000003
+control,"7) $1,000 +",Suburban,ALL,1,188,35,4,703.17
+control,5) $500 - $750,Suburban,ALL,1,739,75,3,353.83000000000004
+mens_email,"7) $1,000 +",Rural,ALL,1,60,14,1,29.99
+control,4) $350 - $500,Suburban,ALL,1,950,128,10,1222.5500000000002
+control,2) $100 - $200,Urban,ALL,1,1928,169,9,936.38
+womens_email,"6) $750 - $1,000",Suburban,ALL,1,259,53,4,266.08
+womens_email,4) $350 - $500,Rural,ALL,1,325,66,5,391.84000000000003
+control,5) $500 - $750,Urban,ALL,1,647,63,4,302.07000000000005
+control,4) $350 - $500,Urban,ALL,1,858,123,10,755.1200000000001
+control,2) $100 - $200,Suburban,ALL,1,2202,181,5,427.33
+control,"7) $1,000 +",Urban,ALL,1,160,24,0,0.0
+mens_email,1) $0 - $100,Suburban,ALL,1,3475,507,28,3347.67
+mens_email,5) $500 - $750,Suburban,ALL,1,655,137,12,1839.19
+womens_email,1) $0 - $100,Rural,ALL,1,1115,183,12,1444.8799999999999
+mens_email,3) $200 - $350,Urban,ALL,1,1617,335,25,2754.11
+mens_email,2) $100 - $200,Suburban,ALL,1,2071,306,19,2246.55
+control,1) $0 - $100,Urban,ALL,1,3012,227,16,2203.04
+mens_email,"6) $750 - $1,000",Rural,ALL,1,105,26,2,59.98
+womens_email,2) $100 - $200,Suburban,ALL,1,2163,286,17,1922.63
+mens_email,2) $100 - $200,Urban,Phone,0,946,133,7,793.98
+womens_email,"7) $1,000 +",Rural,Web,0,10,1,0,0.0
+womens_email,5) $500 - $750,Urban,Multichannel,0,260,38,8,790.74
+control,5) $500 - $750,Rural,Phone,0,75,8,0,0.0
+womens_email,"6) $750 - $1,000",Suburban,Multichannel,0,92,22,2,202.43
+womens_email,"6) $750 - $1,000",Urban,Multichannel,0,112,24,1,69.25
+mens_email,3) $200 - $350,Rural,Phone,0,234,47,3,161.01000000000002
+mens_email,5) $500 - $750,Rural,Phone,0,81,20,2,135.25
+womens_email,5) $500 - $750,Suburban,Phone,0,210,34,4,553.4000000000001
+control,4) $350 - $500,Rural,Multichannel,0,100,19,1,29.99
+control,"7) $1,000 +",Suburban,Web,0,54,10,1,29.99
+control,"7) $1,000 +",Rural,Web,0,21,0,0,0.0
+womens_email,4) $350 - $500,Rural,Web,0,118,25,1,59.32
+womens_email,"7) $1,000 +",Suburban,Phone,0,49,13,1,189.3
+mens_email,"7) $1,000 +",Urban,Web,0,44,8,2,127.22
+womens_email,1) $0 - $100,Urban,Phone,0,1549,161,12,2082.18
+control,1) $0 - $100,Urban,Phone,0,1517,89,6,804.42
+control,"7) $1,000 +",Suburban,Multichannel,0,84,17,1,68.64
+mens_email,"7) $1,000 +",Urban,Multichannel,0,85,20,0,0.0
+womens_email,2) $100 - $200,Rural,Phone,0,357,45,4,444.02
+control,2) $100 - $200,Rural,Phone,0,366,41,2,241.21999999999997
+control,4) $350 - $500,Rural,Web,0,97,21,2,108.16
+control,5) $500 - $750,Suburban,Phone,0,228,18,0,0.0
+control,"6) $750 - $1,000",Rural,Phone,0,24,4,0,0.0
+womens_email,4) $350 - $500,Rural,Multichannel,0,101,22,3,223.17000000000002
+womens_email,"6) $750 - $1,000",Rural,Phone,0,20,2,0,0.0
+control,"7) $1,000 +",Rural,Multichannel,0,26,7,1,86.78
+womens_email,1) $0 - $100,Urban,Web,0,1511,219,18,2711.2800000000007
+womens_email,5) $500 - $750,Suburban,Multichannel,0,307,60,3,198.89999999999998
+control,1) $0 - $100,Urban,Web,0,1495,138,10,1398.6200000000001
+mens_email,5) $500 - $750,Rural,Multichannel,0,89,22,1,172.74
+womens_email,"7) $1,000 +",Suburban,Multichannel,0,81,20,3,1101.93
+womens_email,2) $100 - $200,Rural,Web,0,374,70,5,568.3499999999999
+control,5) $500 - $750,Suburban,Web,0,234,25,2,314.98
+control,2) $100 - $200,Rural,Web,0,340,49,4,440.19
+control,"6) $750 - $1,000",Rural,Web,0,35,8,0,0.0
+control,4) $350 - $500,Rural,Phone,0,119,28,1,29.99
+womens_email,"6) $750 - $1,000",Rural,Web,0,24,8,1,55.02
+mens_email,2) $100 - $200,Urban,Web,0,970,156,8,562.71
+mens_email,3) $200 - $350,Rural,Web,0,279,82,4,470.82
+control,5) $500 - $750,Urban,Multichannel,0,235,24,2,140.71
+mens_email,5) $500 - $750,Urban,Multichannel,0,280,56,2,74.25
+womens_email,4) $350 - $500,Suburban,Multichannel,0,302,51,3,194.99
+control,5) $500 - $750,Rural,Web,0,79,18,2,234.29000000000002
+womens_email,"7) $1,000 +",Rural,Phone,0,24,4,2,232.59
+control,"6) $750 - $1,000",Urban,Multichannel,0,103,17,1,36.89
+mens_email,4) $350 - $500,Rural,Multichannel,0,92,24,1,99.89
+control,3) $200 - $350,Rural,Multichannel,0,109,18,2,358.35
+mens_email,3) $200 - $350,Suburban,Phone,0,740,135,12,1181.2799999999997
+control,1) $0 - $100,Suburban,Phone,0,1753,115,7,937.79
+mens_email,1) $0 - $100,Urban,Phone,0,1514,192,11,1020.6100000000001
+mens_email,1) $0 - $100,Suburban,Web,0,1778,278,19,2341.7400000000002
+mens_email,2) $100 - $200,Rural,Phone,0,336,65,4,900.74
+mens_email,4) $350 - $500,Urban,Web,0,292,74,5,447.7
+control,3) $200 - $350,Urban,Web,0,637,86,3,334.87
+womens_email,4) $350 - $500,Urban,Web,0,294,65,2,60.69
+womens_email,"7) $1,000 +",Urban,Phone,0,45,8,1,83.26
+control,"6) $750 - $1,000",Suburban,Multichannel,0,111,10,0,0.0
+mens_email,"7) $1,000 +",Rural,Web,0,19,4,0,0.0
+womens_email,3) $200 - $350,Urban,Phone,0,690,100,7,835.3600000000001
+mens_email,"6) $750 - $1,000",Suburban,Multichannel,0,106,17,0,0.0
+control,4) $350 - $500,Urban,Web,0,307,51,3,189.04000000000002
+mens_email,"6) $750 - $1,000",Urban,Multichannel,0,102,26,5,550.9
+control,4) $350 - $500,Suburban,Web,0,313,48,4,209.28000000000003
+control,2) $100 - $200,Suburban,Phone,0,1063,69,4,397.34
+mens_email,"7) $1,000 +",Suburban,Web,0,57,15,2,539.1
+womens_email,3) $200 - $350,Rural,Phone,0,252,49,1,37.27
+womens_email,5) $500 - $750,Rural,Multichannel,0,107,19,1,49.55
+control,1) $0 - $100,Rural,Phone,0,549,65,2,167.68
+mens_email,5) $500 - $750,Suburban,Phone,0,188,40,3,268.7
+control,"7) $1,000 +",Urban,Phone,0,43,3,0,0.0
+mens_email,"6) $750 - $1,000",Rural,Phone,0,42,14,0,0.0
+womens_email,2) $100 - $200,Suburban,Phone,0,1109,139,5,523.62
+control,3) $200 - $350,Rural,Web,0,243,55,2,91.02
+womens_email,3) $200 - $350,Suburban,Phone,0,721,101,2,143.43
+womens_email,1) $0 - $100,Rural,Web,0,562,107,7,964.8399999999999
+womens_email,2) $100 - $200,Urban,Web,0,903,123,4,520.04
+mens_email,4) $350 - $500,Urban,Multichannel,0,269,56,6,922.89
+control,3) $200 - $350,Urban,Multichannel,0,365,31,1,29.99
+womens_email,4) $350 - $500,Urban,Multichannel,0,275,57,5,956.03
+control,"6) $750 - $1,000",Suburban,Web,0,81,17,0,0.0
+mens_email,"7) $1,000 +",Rural,Multichannel,0,25,5,0,0.0
+mens_email,3) $200 - $350,Urban,Phone,0,656,132,8,1244.48
+mens_email,1) $0 - $100,Rural,Web,0,608,126,8,852.25
+womens_email,1) $0 - $100,Suburban,Phone,0,1738,202,8,1082.5500000000002
+mens_email,4) $350 - $500,Suburban,Phone,0,317,62,5,551.01
+mens_email,"7) $1,000 +",Suburban,Multichannel,0,96,30,3,221.49
+control,3) $200 - $350,Suburban,Phone,0,655,69,4,347.77
+womens_email,5) $500 - $750,Rural,Web,0,73,17,1,125.56
+control,4) $350 - $500,Suburban,Multichannel,0,320,45,3,379.35
+control,4) $350 - $500,Urban,Multichannel,0,281,38,3,292.02000000000004
+mens_email,"6) $750 - $1,000",Suburban,Web,0,105,20,1,29.99
+mens_email,"6) $750 - $1,000",Urban,Web,0,81,22,2,60.97
+mens_email,1) $0 - $100,Suburban,Phone,0,1697,229,9,1005.9300000000001
+mens_email,2) $100 - $200,Rural,Web,0,368,91,4,783.45
+control,1) $0 - $100,Suburban,Web,0,1767,172,5,540.38
+mens_email,1) $0 - $100,Urban,Web,0,1542,253,17,2248.47
+mens_email,3) $200 - $350,Suburban,Web,0,723,159,13,1208.63
+control,3) $200 - $350,Urban,Phone,0,697,67,2,278.03
+mens_email,4) $350 - $500,Urban,Phone,0,268,65,6,954.5
+womens_email,4) $350 - $500,Urban,Phone,0,297,49,0,0.0
+womens_email,3) $200 - $350,Suburban,Multichannel,0,371,61,5,392.96999999999997
+womens_email,"7) $1,000 +",Urban,Web,0,60,17,2,244.67
+mens_email,"7) $1,000 +",Rural,Phone,0,16,5,1,29.99
+womens_email,5) $500 - $750,Urban,Phone,0,220,29,2,261.93
+mens_email,2) $100 - $200,Suburban,Phone,0,1034,133,9,713.53
+control,2) $100 - $200,Urban,Phone,0,976,70,4,417.5
+womens_email,4) $350 - $500,Suburban,Web,0,360,74,3,202.27000000000004
+control,5) $500 - $750,Rural,Multichannel,0,112,17,0,0.0
+mens_email,5) $500 - $750,Urban,Web,0,207,48,2,119.69999999999999
+control,"6) $750 - $1,000",Urban,Web,0,72,10,0,0.0
+control,5) $500 - $750,Urban,Web,0,212,22,0,0.0
+womens_email,"6) $750 - $1,000",Urban,Phone,0,78,14,0,0.0
+womens_email,"6) $750 - $1,000",Suburban,Phone,0,88,17,2,63.64999999999999
+mens_email,3) $200 - $350,Rural,Multichannel,0,122,36,4,174.27
+mens_email,4) $350 - $500,Rural,Web,0,114,38,2,386.35
+mens_email,2) $100 - $200,Suburban,Web,0,1037,173,10,1533.02
+mens_email,4) $350 - $500,Rural,Phone,0,102,25,1,29.99
+mens_email,5) $500 - $750,Urban,Phone,0,217,37,3,280.93
+womens_email,"6) $750 - $1,000",Suburban,Web,0,79,14,0,0.0
+control,5) $500 - $750,Urban,Phone,0,200,17,2,161.36
+control,2) $100 - $200,Urban,Web,0,952,99,5,518.88
+control,"6) $750 - $1,000",Urban,Phone,0,63,10,2,180.51999999999998
+womens_email,4) $350 - $500,Suburban,Phone,0,335,55,2,183.9
+womens_email,5) $500 - $750,Urban,Web,0,192,40,5,731.06
+womens_email,"6) $750 - $1,000",Urban,Web,0,76,16,2,201.34
+womens_email,"7) $1,000 +",Rural,Multichannel,0,26,5,0,0.0
+mens_email,5) $500 - $750,Rural,Web,0,68,13,0,0.0
+control,5) $500 - $750,Suburban,Multichannel,0,277,32,1,38.85
+womens_email,5) $500 - $750,Suburban,Web,0,210,33,1,47.39
+womens_email,4) $350 - $500,Rural,Phone,0,106,19,1,109.35
+control,"6) $750 - $1,000",Rural,Multichannel,0,42,7,0,0.0
+mens_email,"7) $1,000 +",Urban,Phone,0,58,18,1,60.9
+womens_email,"7) $1,000 +",Suburban,Web,0,69,14,2,149.82999999999998
+control,"7) $1,000 +",Suburban,Phone,0,50,8,2,604.54
+womens_email,"6) $750 - $1,000",Rural,Multichannel,0,24,7,0,0.0
+control,"7) $1,000 +",Rural,Phone,0,21,3,1,112.69
+mens_email,5) $500 - $750,Suburban,Web,0,213,49,3,906.97
+control,4) $350 - $500,Suburban,Phone,0,317,35,3,633.9200000000001
+control,4) $350 - $500,Urban,Phone,0,270,34,4,274.06
+womens_email,3) $200 - $350,Urban,Web,0,661,114,2,184.19
+control,2) $100 - $200,Suburban,Web,0,1139,112,1,29.99
+control,3) $200 - $350,Suburban,Multichannel,0,379,43,2,143.05
+mens_email,3) $200 - $350,Urban,Multichannel,0,335,59,6,696.7
+control,1) $0 - $100,Rural,Web,0,531,67,2,85.7
+womens_email,3) $200 - $350,Rural,Web,0,249,65,3,409.26
+mens_email,"7) $1,000 +",Suburban,Phone,0,64,17,2,641.53
+mens_email,4) $350 - $500,Suburban,Multichannel,0,310,70,7,1036.07
+mens_email,"6) $750 - $1,000",Rural,Web,0,26,4,1,29.99
+control,"7) $1,000 +",Urban,Web,0,55,11,0,0.0
+womens_email,2) $100 - $200,Suburban,Web,0,1054,147,12,1399.01
+womens_email,1) $0 - $100,Rural,Phone,0,553,76,5,480.03999999999996
+womens_email,3) $200 - $350,Suburban,Web,0,754,130,4,137.67000000000002
+womens_email,2) $100 - $200,Urban,Phone,0,930,107,7,710.8100000000001
+mens_email,3) $200 - $350,Suburban,Multichannel,0,375,68,2,59.98
+control,3) $200 - $350,Rural,Phone,0,250,47,4,421.98
+control,"6) $750 - $1,000",Suburban,Phone,0,91,13,0,0.0
+womens_email,"7) $1,000 +",Urban,Multichannel,0,64,12,0,0.0
+mens_email,3) $200 - $350,Urban,Web,0,626,144,11,812.9300000000001
+womens_email,3) $200 - $350,Urban,Multichannel,0,339,37,1,347.49
+womens_email,1) $0 - $100,Suburban,Web,0,1721,240,11,1402.58
+control,3) $200 - $350,Suburban,Web,0,709,95,8,1767.51
+mens_email,"6) $750 - $1,000",Urban,Phone,0,71,12,3,396.21
+mens_email,"6) $750 - $1,000",Suburban,Phone,0,74,16,3,115.03999999999999
+mens_email,4) $350 - $500,Suburban,Web,0,333,88,9,980.2
+mens_email,5) $500 - $750,Suburban,Multichannel,0,254,48,6,663.52
+mens_email,1) $0 - $100,Rural,Phone,0,585,107,7,681.18
+womens_email,3) $200 - $350,Rural,Multichannel,0,118,18,1,45.83
+womens_email,5) $500 - $750,Rural,Phone,0,83,22,1,273.8
+mens_email,"6) $750 - $1,000",Rural,Multichannel,0,37,8,1,29.99
+control,"7) $1,000 +",Urban,Multichannel,0,62,10,0,0.0
+womens_email,1) $0 - $100,ALL,Phone,2,3840,439,25,3644.77
+womens_email,5) $500 - $750,ALL,Multichannel,2,674,117,12,1039.19
+control,4) $350 - $500,ALL,Multichannel,2,701,102,7,701.3600000000001
+mens_email,"7) $1,000 +",ALL,Web,2,120,27,4,666.32
+control,"7) $1,000 +",ALL,Multichannel,2,172,34,2,155.42000000000002
+control,5) $500 - $750,ALL,Multichannel,2,624,73,3,179.56
+mens_email,4) $350 - $500,ALL,Phone,2,687,152,12,1535.5
+control,"6) $750 - $1,000",ALL,Phone,2,178,27,2,180.51999999999998
+womens_email,3) $200 - $350,ALL,Phone,2,1663,250,10,1016.0600000000002
+control,3) $200 - $350,ALL,Phone,2,1602,183,10,1047.78
+womens_email,"7) $1,000 +",ALL,Web,2,139,32,4,394.5
+mens_email,4) $350 - $500,ALL,Web,2,739,200,16,1814.25
+mens_email,"7) $1,000 +",ALL,Phone,2,138,40,4,732.42
+womens_email,2) $100 - $200,ALL,Phone,2,2396,291,16,1678.45
+womens_email,4) $350 - $500,ALL,Multichannel,2,678,130,11,1374.19
+control,2) $100 - $200,ALL,Web,2,2431,260,10,989.06
+womens_email,"6) $750 - $1,000",ALL,Web,2,179,38,3,256.36
+mens_email,3) $200 - $350,ALL,Web,2,1628,385,28,2492.38
+control,"6) $750 - $1,000",ALL,Multichannel,2,256,34,1,36.89
+control,3) $200 - $350,ALL,Multichannel,2,853,92,5,531.3900000000001
+womens_email,3) $200 - $350,ALL,Multichannel,2,828,116,7,786.29
+mens_email,"6) $750 - $1,000",ALL,Web,2,212,46,4,120.94999999999999
+womens_email,4) $350 - $500,ALL,Phone,2,738,123,3,293.25
+womens_email,"7) $1,000 +",ALL,Phone,2,118,25,4,505.15
+control,"6) $750 - $1,000",ALL,Web,2,188,35,0,0.0
+control,3) $200 - $350,ALL,Web,2,1589,236,13,2193.4
+womens_email,3) $200 - $350,ALL,Web,2,1664,309,9,731.1200000000001
+mens_email,3) $200 - $350,ALL,Multichannel,2,832,163,12,930.95
+control,5) $500 - $750,ALL,Phone,2,503,43,2,161.36
+control,1) $0 - $100,ALL,Web,2,3793,377,17,2024.7000000000003
+control,4) $350 - $500,ALL,Phone,2,706,97,8,937.97
+mens_email,4) $350 - $500,ALL,Multichannel,2,671,150,14,2058.85
+control,"7) $1,000 +",ALL,Phone,2,114,14,3,717.23
+womens_email,"7) $1,000 +",ALL,Multichannel,2,171,37,3,1101.93
+mens_email,3) $200 - $350,ALL,Phone,2,1630,314,23,2586.77
+control,"7) $1,000 +",ALL,Web,2,130,21,1,29.99
+control,1) $0 - $100,ALL,Phone,2,3819,269,15,1909.89
+mens_email,"7) $1,000 +",ALL,Multichannel,2,206,55,3,221.49
+control,4) $350 - $500,ALL,Web,2,717,120,9,506.4800000000001
+control,5) $500 - $750,ALL,Web,2,525,65,4,549.27
+womens_email,4) $350 - $500,ALL,Web,2,772,164,6,322.28000000000003
+mens_email,"6) $750 - $1,000",ALL,Phone,2,187,42,6,511.25
+womens_email,"6) $750 - $1,000",ALL,Multichannel,2,228,53,3,271.68
+control,2) $100 - $200,ALL,Phone,2,2405,180,10,1056.06
+womens_email,"6) $750 - $1,000",ALL,Phone,2,186,33,2,63.64999999999999
+womens_email,2) $100 - $200,ALL,Web,2,2331,340,21,2487.3999999999996
+mens_email,"6) $750 - $1,000",ALL,Multichannel,2,245,51,6,580.89
+mens_email,5) $500 - $750,ALL,Phone,2,486,97,8,684.88
+mens_email,1) $0 - $100,ALL,Phone,2,3796,528,27,2707.7200000000003
+mens_email,2) $100 - $200,ALL,Phone,2,2316,331,20,2408.25
+womens_email,5) $500 - $750,ALL,Web,2,475,90,7,904.01
+womens_email,5) $500 - $750,ALL,Phone,2,513,85,7,1089.13
+mens_email,2) $100 - $200,ALL,Web,2,2375,420,22,2879.1800000000003
+mens_email,1) $0 - $100,ALL,Web,2,3928,657,44,5442.46
+mens_email,5) $500 - $750,ALL,Web,2,488,110,5,1026.67
+womens_email,1) $0 - $100,ALL,Web,2,3794,566,36,5078.700000000001
+mens_email,5) $500 - $750,ALL,Multichannel,2,623,126,9,910.51
+mens_email,ALL,Suburban,ALL,5,9501,1647,118,13997.73
+control,ALL,Urban,ALL,5,8542,827,48,5056.910000000001
+mens_email,ALL,Urban,ALL,5,8563,1511,105,11376.05
+mens_email,ALL,Rural,ALL,5,3243,736,44,4937.91
+womens_email,ALL,Urban,ALL,5,8556,1230,79,10790.320000000002
+control,ALL,Suburban,ALL,5,9625,953,48,6443.38
+womens_email,ALL,Rural,ALL,5,3181,581,37,4077.9699999999993
+womens_email,ALL,Suburban,ALL,5,9650,1427,73,8169.82
+control,ALL,Rural,ALL,5,3139,482,26,2408.04
+control,ALL,Urban,Web,4,3730,417,21,2441.4100000000003
+mens_email,ALL,Rural,Phone,4,1396,283,18,1938.16
+control,ALL,Suburban,Phone,4,4157,327,20,2921.3599999999997
+womens_email,ALL,Suburban,Phone,4,4250,561,24,2739.8500000000004
+womens_email,ALL,Rural,Multichannel,4,376,71,5,318.55
+mens_email,ALL,Suburban,Web,4,4246,782,57,7539.650000000001
+womens_email,ALL,Suburban,Web,4,4247,652,33,3338.75
+control,ALL,Suburban,Web,4,4297,479,21,2892.13
+control,ALL,Rural,Multichannel,4,389,68,4,475.12
+mens_email,ALL,Urban,Phone,4,3730,589,39,4751.610000000001
+womens_email,ALL,Rural,Phone,4,1395,217,14,1577.0700000000002
+womens_email,ALL,Urban,Web,4,3697,594,35,4653.27
+control,ALL,Suburban,Multichannel,4,1171,147,7,629.89
+womens_email,ALL,Suburban,Multichannel,4,1153,214,16,2091.22
+mens_email,ALL,Rural,Multichannel,4,365,95,7,476.89
+control,ALL,Rural,Phone,4,1404,196,10,973.5600000000001
+mens_email,ALL,Urban,Multichannel,4,1071,217,19,2244.74
+control,ALL,Urban,Multichannel,4,1046,120,7,499.61000000000007
+mens_email,ALL,Rural,Web,4,1482,358,19,2522.86
+control,ALL,Urban,Phone,4,3766,290,20,2115.8900000000003
+control,ALL,Rural,Web,4,1346,218,12,959.3600000000001
+womens_email,ALL,Rural,Web,4,1410,293,18,2182.3499999999995
+mens_email,ALL,Suburban,Multichannel,4,1141,233,18,1981.06
+womens_email,ALL,Urban,Phone,4,3809,468,29,3973.54
+mens_email,ALL,Urban,Web,4,3762,705,47,4379.7
+mens_email,ALL,Suburban,Phone,4,4114,632,43,4477.0199999999995
+womens_email,ALL,Urban,Multichannel,4,1050,168,15,2163.51
+mens_email,ALL,ALL,Phone,6,9240,1504,100,11166.79
+control,ALL,ALL,Phone,6,9327,813,50,6010.8099999999995
+mens_email,ALL,ALL,Web,6,9490,1845,123,14442.210000000001
+womens_email,ALL,ALL,Web,6,9354,1539,86,10174.369999999999
+control,ALL,ALL,Multichannel,6,2606,335,18,1604.6200000000001
+control,ALL,ALL,Web,6,9373,1114,54,6292.9000000000015
+womens_email,ALL,ALL,Multichannel,6,2579,453,36,4573.280000000001
+mens_email,ALL,ALL,Multichannel,6,2577,545,44,4702.69
+womens_email,ALL,ALL,Phone,6,9454,1246,67,8290.46
+ALL,2) $100 - $200,ALL,ALL,11,14254,1822,99,11498.4
+ALL,3) $200 - $350,ALL,ALL,11,12289,2048,117,12316.140000000001
+ALL,4) $350 - $500,ALL,ALL,11,6409,1238,86,9544.130000000001
+ALL,"6) $750 - $1,000",ALL,ALL,11,1859,359,27,2022.19
+ALL,"7) $1,000 +",ALL,ALL,11,1308,285,28,4524.45
+ALL,5) $500 - $750,ALL,ALL,11,4911,806,57,6544.58
+ALL,1) $0 - $100,ALL,ALL,11,22970,2836,164,20808.24
+ALL,1) $0 - $100,Urban,ALL,9,9128,1052,74,10265.580000000002
+ALL,3) $200 - $350,Urban,ALL,9,5006,770,41,4764.04
+ALL,"6) $750 - $1,000",Suburban,ALL,9,827,146,8,411.11
+ALL,4) $350 - $500,Urban,ALL,9,2553,489,34,4096.93
+ALL,"6) $750 - $1,000",Rural,ALL,9,274,62,3,115.0
+ALL,1) $0 - $100,Rural,ALL,9,3388,548,31,3231.6899999999996
+ALL,"7) $1,000 +",Urban,ALL,9,516,107,6,516.05
+ALL,2) $100 - $200,Rural,ALL,9,2141,361,23,3377.9700000000003
+ALL,"7) $1,000 +",Rural,ALL,9,188,34,5,462.04999999999995
+ALL,5) $500 - $750,Suburban,ALL,9,2121,339,23,2992.7100000000005
+ALL,2) $100 - $200,Urban,ALL,9,5677,688,35,3523.92
+ALL,1) $0 - $100,Suburban,ALL,9,10454,1236,59,7310.970000000001
+ALL,5) $500 - $750,Urban,ALL,9,2023,311,26,2560.6800000000003
+ALL,2) $100 - $200,Suburban,ALL,9,6436,773,41,4596.51
+ALL,3) $200 - $350,Suburban,ALL,9,5427,861,52,5382.29
+ALL,4) $350 - $500,Suburban,ALL,9,2907,528,39,4370.99
+ALL,"6) $750 - $1,000",Urban,ALL,9,758,151,16,1496.08
+ALL,"7) $1,000 +",Suburban,ALL,9,604,144,17,3546.3500000000004
+ALL,5) $500 - $750,Rural,ALL,9,767,156,8,991.19
+ALL,4) $350 - $500,Rural,ALL,9,949,221,13,1076.21
+ALL,3) $200 - $350,Rural,ALL,9,1856,417,24,2169.8100000000004
+ALL,3) $200 - $350,Urban,Web,8,1924,344,16,1331.9900000000002
+ALL,5) $500 - $750,Urban,Phone,8,637,83,7,704.22
+ALL,"7) $1,000 +",Rural,Web,8,50,5,0,0.0
+ALL,5) $500 - $750,Suburban,Web,8,657,107,6,1269.3400000000001
+ALL,5) $500 - $750,Urban,Multichannel,8,775,118,12,1005.7
+ALL,3) $200 - $350,Suburban,Web,8,2186,384,25,3113.8100000000004
+ALL,5) $500 - $750,Suburban,Phone,8,626,92,7,822.1000000000001
+ALL,"7) $1,000 +",Rural,Phone,8,61,12,4,375.27
+ALL,3) $200 - $350,Suburban,Phone,8,2116,305,18,1672.4799999999998
+ALL,3) $200 - $350,Urban,Multichannel,8,1039,127,8,1074.18
+ALL,4) $350 - $500,Rural,Multichannel,8,293,65,5,353.05
+ALL,"7) $1,000 +",Suburban,Web,8,180,39,5,718.9200000000001
+ALL,"7) $1,000 +",Urban,Web,8,159,36,4,371.89
+ALL,3) $200 - $350,Rural,Phone,8,736,143,8,620.26
+ALL,"6) $750 - $1,000",Suburban,Web,8,265,51,1,29.99
+ALL,4) $350 - $500,Suburban,Phone,8,969,152,10,1368.8300000000002
+ALL,"6) $750 - $1,000",Rural,Multichannel,8,103,22,1,29.99
+ALL,1) $0 - $100,Rural,Phone,8,1687,248,14,1328.8999999999999
+ALL,1) $0 - $100,Rural,Web,8,1701,300,17,1902.79
+ALL,2) $100 - $200,Rural,Web,8,1082,210,13,1791.99
+ALL,"6) $750 - $1,000",Urban,Multichannel,8,317,67,7,657.04
+ALL,5) $500 - $750,Rural,Phone,8,239,50,3,409.05
+ALL,4) $350 - $500,Rural,Web,8,329,84,5,553.83
+ALL,"7) $1,000 +",Suburban,Multichannel,8,261,67,7,1392.0600000000002
+ALL,"7) $1,000 +",Urban,Multichannel,8,211,42,0,0.0
+ALL,"6) $750 - $1,000",Rural,Web,8,85,20,2,85.01
+ALL,2) $100 - $200,Urban,Web,8,2825,378,17,1601.63
+ALL,1) $0 - $100,Suburban,Web,8,5266,690,35,4284.700000000001
+ALL,"6) $750 - $1,000",Suburban,Multichannel,8,309,49,2,202.43
+ALL,4) $350 - $500,Urban,Phone,8,835,148,10,1228.56
+ALL,1) $0 - $100,Urban,Phone,8,4580,442,29,3907.21
+ALL,2) $100 - $200,Suburban,Phone,8,3206,341,18,1634.49
+ALL,"6) $750 - $1,000",Urban,Web,8,229,48,4,262.31
+ALL,"7) $1,000 +",Suburban,Phone,8,163,38,5,1435.37
+ALL,5) $500 - $750,Rural,Multichannel,8,308,58,2,222.29000000000002
+ALL,3) $200 - $350,Rural,Web,8,771,202,9,971.1
+ALL,"7) $1,000 +",Urban,Phone,8,146,29,2,144.16
+ALL,4) $350 - $500,Suburban,Web,8,1006,210,16,1391.75
+ALL,4) $350 - $500,Urban,Multichannel,8,825,151,14,2170.94
+ALL,"6) $750 - $1,000",Suburban,Phone,8,253,46,5,178.69
+ALL,"7) $1,000 +",Rural,Multichannel,8,77,17,1,86.78
+ALL,5) $500 - $750,Suburban,Multichannel,8,838,140,10,901.27
+ALL,3) $200 - $350,Urban,Phone,8,2043,299,17,2357.87
+ALL,3) $200 - $350,Suburban,Multichannel,8,1125,172,9,596.0
+ALL,5) $500 - $750,Urban,Web,8,611,110,7,850.76
+ALL,"6) $750 - $1,000",Rural,Phone,8,86,20,0,0.0
+ALL,4) $350 - $500,Rural,Phone,8,327,72,3,169.33
+ALL,4) $350 - $500,Suburban,Multichannel,8,932,166,13,1610.4099999999999
+ALL,5) $500 - $750,Rural,Web,8,220,48,3,359.85
+ALL,3) $200 - $350,Rural,Multichannel,8,349,72,7,578.45
+ALL,1) $0 - $100,Suburban,Phone,8,5188,546,24,3026.2700000000004
+ALL,4) $350 - $500,Urban,Web,8,893,190,10,697.4300000000001
+ALL,2) $100 - $200,Urban,Phone,8,2852,310,18,1922.29
+ALL,1) $0 - $100,Urban,Web,8,4548,610,45,6358.370000000001
+ALL,"6) $750 - $1,000",Urban,Phone,8,212,36,5,576.73
+ALL,2) $100 - $200,Suburban,Web,8,3230,432,23,2962.02
+ALL,2) $100 - $200,Rural,Phone,8,1059,151,10,1585.98
+ALL,2) $100 - $200,ALL,Phone,10,7117,802,46,5142.76
+ALL,"7) $1,000 +",ALL,Web,10,389,80,9,1090.81
+ALL,5) $500 - $750,ALL,Multichannel,10,1921,316,24,2129.26
+ALL,5) $500 - $750,ALL,Web,10,1488,265,16,2479.95
+ALL,"7) $1,000 +",ALL,Multichannel,10,549,126,8,1478.8400000000001
+ALL,3) $200 - $350,ALL,Multichannel,10,2513,371,24,2248.63
+ALL,4) $350 - $500,ALL,Multichannel,10,2050,382,32,4134.4
+ALL,3) $200 - $350,ALL,Phone,10,4895,747,43,4650.61
+ALL,4) $350 - $500,ALL,Phone,10,2131,372,23,2766.7200000000003
+ALL,1) $0 - $100,ALL,Web,10,11515,1600,97,12545.86
+ALL,"6) $750 - $1,000",ALL,Multichannel,10,729,138,10,889.46
+ALL,5) $500 - $750,ALL,Phone,10,1502,225,17,1935.3700000000001
+ALL,3) $200 - $350,ALL,Web,10,4881,930,50,5416.9000000000015
+ALL,1) $0 - $100,ALL,Phone,10,11455,1236,67,8262.380000000001
+ALL,4) $350 - $500,ALL,Web,10,2228,484,31,2643.01
+ALL,"6) $750 - $1,000",ALL,Web,10,579,119,7,377.31
+ALL,2) $100 - $200,ALL,Web,10,7137,1020,53,6355.639999999999
+ALL,"6) $750 - $1,000",ALL,Phone,10,551,102,10,755.4200000000001
+ALL,"7) $1,000 +",ALL,Phone,10,370,79,11,1954.8
+ALL,ALL,Rural,ALL,13,9563,1799,107,11423.92
+ALL,ALL,Suburban,ALL,13,28776,4027,239,28610.930000000004
+ALL,ALL,Urban,ALL,13,25661,3568,232,27223.280000000002
+ALL,ALL,Suburban,Web,12,12790,1913,111,13770.530000000002
+ALL,ALL,Urban,Multichannel,12,3167,505,41,4907.860000000001
+ALL,ALL,Suburban,Multichannel,12,3465,594,41,4702.17
+ALL,ALL,Rural,Web,12,4238,869,49,5664.570000000001
+ALL,ALL,Urban,Phone,12,11305,1347,88,10841.04
+ALL,ALL,Rural,Phone,12,4195,696,42,4488.79
+ALL,ALL,Suburban,Phone,12,12521,1520,87,10138.23
+ALL,ALL,Urban,Web,12,11189,1716,103,11474.380000000001
+ALL,ALL,Rural,Multichannel,12,1130,234,16,1270.5600000000002
+ALL,ALL,ALL,Phone,14,28021,3563,217,25468.06
+ALL,ALL,ALL,Web,14,28217,4498,263,30909.480000000003
+ALL,ALL,ALL,Multichannel,14,7762,1333,98,10880.59

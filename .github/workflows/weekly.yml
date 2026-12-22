@@ -1,0 +1,23 @@
+name: weekly-refresh
+on:
+  schedule:
+    - cron: "30 2 * * 1"   # Mondays 08:00 IST
+  workflow_dispatch:
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - uses: actions/cache@v4
+        with: { path: data/sklift, key: liftlab-data-v1 }
+      - run: pip install -r requirements.txt
+      - run: python scripts/run_pipeline.py   # exits non-zero if any data check fails
+      - uses: actions/upload-artifact@v4
+        with:
+          name: liftlab-extracts
+          path: |
+            exports/
+            reports/

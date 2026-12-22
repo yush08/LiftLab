@@ -1,0 +1,167 @@
+{
+  "arms": [
+    {
+      "arm": "control",
+      "conversion_rate": 0.005726086548390125
+    },
+    {
+      "arm": "womens_email",
+      "conversion_rate": 0.008837144059475383
+    },
+    {
+      "arm": "mens_email",
+      "conversion_rate": 0.01253109306800582
+    }
+  ],
+  "lift": [
+    {
+      "arm": "mens_email",
+      "abs_lift": 0.006805006519615695,
+      "ci_low": 0.005000070747732389,
+      "ci_high": 0.008609942291499001,
+      "rel_lift": 1.188421876286328
+    },
+    {
+      "arm": "womens_email",
+      "abs_lift": 0.003111057511085258,
+      "ci_low": 0.0014985923661468032,
+      "ci_high": 0.004723522656023713,
+      "rel_lift": 0.5433130436982172
+    }
+  ],
+  "qini": {
+    "Best model": [
+      0.0,
+      4112.6157653871305,
+      5264.769210386858,
+      6016.475179948953,
+      6343.061310782243,
+      6656.591090107791,
+      6846.715318137478,
+      6899.455746106843,
+      6899.455746106843,
+      6992.2931492842545,
+      7211.988437669206
+    ],
+    "Random targeting": [
+      0.0,
+      592.9148495149657,
+      1114.6865351275483,
+      2001.131138515746,
+      2756.974816412894,
+      3511.0675189441063,
+      4326.705564933447,
+      5051.471290559948,
+      5916.567866834408,
+      6586.175962293793,
+      7201.327458101492
+    ]
+  },
+  "deciles": [
+    {
+      "decile": 1,
+      "observed_uplift": 0.05911206880550715
+    },
+    {
+      "decile": 2,
+      "observed_uplift": 0.006827466756186784
+    },
+    {
+      "decile": 3,
+      "observed_uplift": 0.003442809523248467
+    },
+    {
+      "decile": 4,
+      "observed_uplift": 0.002295782956857456
+    },
+    {
+      "decile": 5,
+      "observed_uplift": 0.001306878150441856
+    },
+    {
+      "decile": 6,
+      "observed_uplift": 0.0005285520038879649
+    },
+    {
+      "decile": 7,
+      "observed_uplift": -6.210891362299275e-06
+    },
+    {
+      "decile": 8,
+      "observed_uplift": 0.00022643052309840857
+    },
+    {
+      "decile": 9,
+      "observed_uplift": 1.034721368936369e-05
+    },
+    {
+      "decile": 10,
+      "observed_uplift": 0.0033665220618078265
+    }
+  ],
+  "peeking": [
+    {
+      "method": "Fixed horizon (look once, day 28)",
+      "true_lift": 0.0,
+      "reject_rate": 0.0496,
+      "avg_stop_day": 28.0
+    },
+    {
+      "method": "Naive daily peeking",
+      "true_lift": 0.0,
+      "reject_rate": 0.2704,
+      "avg_stop_day": 22.6036
+    },
+    {
+      "method": "Group sequential (O'Brien-Fleming style)",
+      "true_lift": 0.0,
+      "reject_rate": 0.0492,
+      "avg_stop_day": 27.7225
+    },
+    {
+      "method": "Fixed horizon (look once, day 28)",
+      "true_lift": 0.01,
+      "reject_rate": 0.78,
+      "avg_stop_day": 28.0
+    },
+    {
+      "method": "Naive daily peeking",
+      "true_lift": 0.01,
+      "reject_rate": 0.8792,
+      "avg_stop_day": 12.1961
+    },
+    {
+      "method": "Group sequential (O'Brien-Fleming style)",
+      "true_lift": 0.01,
+      "reject_rate": 0.7628,
+      "avg_stop_day": 21.3546
+    }
+  ],
+  "best": {
+    "model": "S-learner (one model, treatment as a feature)",
+    "qini_auc": 0.08592501844547817,
+    "uplift_top30": 0.029402438588528715,
+    "uplift_all": 0.010618284720554025
+  },
+  "share_of_effect_top30": 0.8307115328603073,
+  "criteo": [
+    {
+      "treatment": 0,
+      "users": 2096937,
+      "visits": 80105.0,
+      "conversions": 4063.0,
+      "exposed_users": 0.0,
+      "visit_rate": 0.03820095691954503,
+      "conversion_rate": 0.0019375880152813366
+    },
+    {
+      "treatment": 1,
+      "users": 11882655,
+      "visits": 576824.0,
+      "conversions": 36711.0,
+      "exposed_users": 428212.0,
+      "visit_rate": 0.048543360048743316,
+      "conversion_rate": 0.0030894610674129645
+    }
+  ]
+}

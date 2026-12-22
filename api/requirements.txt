@@ -1,0 +1,19 @@
+# Backend runtime dependencies for deploying the LiftLab FastAPI service.
+#
+# This is a lean subset of the project's root requirements.txt — only what the
+# API actually imports at runtime (verified by loading api.main and inspecting
+# sys.modules). The heavy modelling stack (scikit-learn, scikit-uplift, shap,
+# statsmodels, matplotlib) runs offline in the pipeline and is NOT needed to
+# serve the API, which reads precomputed marts and computes only power/MDE and
+# ROI live.
+#
+# Use this file on the backend host for a smaller, faster install. The root
+# requirements.txt also works if you prefer one file.
+
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+duckdb>=1.0
+numpy>=1.26
+scipy>=1.12
+pandas>=2.2       # duckdb .df() materializes marts through pandas
